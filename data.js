@@ -2,13 +2,13 @@ const EVENT_CONFIG = {
   titulo: "PEPEMANIA 27",
   subtitulo: "LA GALA DEFINITIVA DE FIN DE AÑO",
   // Cuando cierres fecha y lugar, editás estas 3 líneas y subís el cambio:
-  fecha: "DICIEMBRE 2026 — FECHA A CONFIRMAR",
-  hora: "21:30 HS (PUNTUALIDAD DE FESTIVAL)",
+  fecha: "VIERNES 18 DE DICIEMBRE 2026",
+  hora: "23:00 HS",
   lugar: "LOCACIÓN CLASIFICADA (Se libera a los acreditados)",
   premioProde: "CAJA NAVIDEÑA OFICIAL PEPEMANIA 27",
-  premioMayor: "EL PEPÓN DE DIAMANTE",
+  premioMayor: "PREMIO PEPÓN DE DIAMANTE",
   // Pegá acá adentro de las comillas la URL que copiaste de Google Apps Script:
-  googleSheetUrl: ""
+  googleSheetUrl: "https://script.google.com/macros/s/AKfycbwjjCwb-0kDuMpIF8V_P_ZYR1NuWlpef06xGdaBygFKdZXpeWy4UCUZGCmywffRF4lD/exec"
 };
 
 // LISTA BLANCA DE INVITADOS (Cero colados: solo aparece quien cargues acá)
@@ -16,23 +16,48 @@ const EVENT_CONFIG = {
 const INVITADOS = [
   {
     nombre: "Franco 'Pepe' Rivera",
-    rol: "COMMISSIONER & SHOWRUNNER",
+    rol: "PRODUCTOR DEL EVENTO",
     bajada: "El dueño del circo. 27 años sobreviviendo al cine y a las cabinas."
   },
   {
-    nombre: "Manu Martínez",
-    rol: "MAIN EVENTER DE FADU",
-    bajada: "Acreditado histórico. Prohibido hablar de Star Wars después de las 3 AM."
+    nombre: "Manuel Martínez Philips",
+    rol: "MEJOR ADC",
+    bajada: "Pase para carrearme en el LoL."
   },
   {
-    nombre: "Tomi",
-    rol: "CAMPEÓN INTERCONTINENTAL DE LLEGAR TARDE",
-    bajada: "Pase libre para pizza post-función y mesas de fin de año."
+    nombre: "Tomás Quinteros",
+    rol: "ORGANIZADOR DE PARTIDOS DE FUTBOL",
+    bajada: "Vale por un 'si' de Pepe a la propuesta de jugar un partido."
   },
   {
-    nombre: "Camila",
-    rol: "INVITADA DE HONOR · VIP BACKSTAGE",
-    bajada: "Acreditación directa desde Parque Brown sin escalas."
+    nombre: "Cula Rabanal",
+    rol: "CHICA CORPORATIVA",
+    bajada: "Vale por un 'si' de Pepe a la propuesta de entrar a laburar con vos."
+  },
+  {
+    nombre: "Tomás Nicolás Soto",
+    rol: "EL RE CONTRA RE PEDAZO DE RE MIL",
+    bajada: "Pase habilitado para poder gritar KINKY NASTY toda la noche."
+  },
+  {
+    nombre: "Luciano Velázquez",
+    rol: "EL QUE GRITA: DALEEEEEEEEEEEE",
+    bajada: "Pase habilitado para poder hacer locuras... EL LOCO."
+  },
+  {
+    nombre: "Gonzalo Mosqueda",
+    rol: "FUTURO ARRENDADOR",
+    bajada: "No vale por nada hasta que el departamento este bien pintado."
+  },
+  {
+    nombre: "Diego Luengo",
+    rol: "CHOCHO",
+    bajada: "Pase canjeable por unas milanesas con papas."
+  },
+  {
+    nombre: "Nicolás Santana",
+    rol: "PROYECCIONISTA",
+    bajada: "Vale por que Pepe haga todos los mantenimientos del mes (válido del 04/01 al 20/01)."
   }
   // Seguí agregando invitados copiando un bloque { nombre: "...", rol: "...", bajada: "..." },
 ];
