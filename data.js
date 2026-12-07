@@ -62,7 +62,7 @@ const INVITADOS = [
   {
     nombre: "Delfina Carrencá",
     rol: "CABEZA DE NOVIA",
-    bajada: "De viaje en Miami."
+    bajada: "Obligada a traer un regalo de USA por ausentarse. Nada de One Piece porfa."
   },
   {
     nombre: "Demián López",
@@ -73,6 +73,11 @@ const INVITADOS = [
     nombre: "Diego Luengo",
     rol: "CHOCHO",
     bajada: "Habilitado a hacerse unas milanesas con papas. Coño."
+  },
+  {
+    nombre: "Emilia Loscalzo",
+    rol: "HOLANDESA",
+    bajada: "Volve pronto Emi, la Pepemania te espera."
   },
   {
     nombre: "Emilio López",
