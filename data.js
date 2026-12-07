@@ -60,6 +60,11 @@ const INVITADOS = [
     bajada: "Habilitada a meter a Pepe a laburar a su empresa. Por favor Cula dale."
   },
   {
+    nombre: "Delfina Carrencá",
+    rol: "CABEZA DE NOVIA",
+    bajada: "De viaje en Miami."
+  },
+  {
     nombre: "Demián López",
     rol: "PIBE SEXY",
     bajada: "Habilitado a besar indiscriminadamente al cumpleañero."
