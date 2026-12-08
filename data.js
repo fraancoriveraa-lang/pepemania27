@@ -250,7 +250,7 @@ const INVITADOS = [
     bajada: "Ojo con las birras negras Santi."
   },
   {
-    nombre: "Universofi",
+    nombre: "Sofía Razumney",
     rol: "HADA",
     bajada: "Preguntale el apellido. Si podes escribilo bien, te llevas un trajo."
   },
