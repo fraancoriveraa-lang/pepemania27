@@ -326,75 +326,118 @@ const INVITADOS = [
 // LAS 12 TERNAS OFICIALES DEL PRODE
 const TERNAS = [
   {
-    id: "personaje_ano",
-    titulo: "1. PERSONAJE DEL AÑO (EL PEPÓN DE DIAMANTE)",
-    descripcion: "El Main Event. El único trofeo físico grande de la noche, a criterio absoluto del jurado.",
-    nominados: ["Nominado 1", "Nominado 2", "Nominado 3", "Nominado 4"]
-  },
-  {
     id: "mejor_companero",
-    titulo: "2. MEJOR COMPAÑERO",
+    titulo: "1. MEJOR COMPAÑERO",
     descripcion: "Exclusivo del mundo laboral y las trincheras de proyección.",
-    nominados: ["Nominado 1", "Nominado 2", "Nominado 3"]
+    imagen: "",
+    nominados: [
+      {
+        nombre: "Nicolás Santana",
+        foto: "",
+        desc: "En la secundaria era medio boludo, pero en el laburo, después de tantos años sin convivir tanto el día a día, confirmé que es boludo completo. Gracias Nico."
+      },
+      {
+        nombre: "Guadalupe Arellano",
+        foto: "",
+        desc: "Mi oficial de servicios full time favorita. Siempre dispuesta a romperse la merienda y viborear en el podio. Betty para toda la vida."
+      },
+      {
+        nombre: "Luana Lizarraga",
+        foto: "",
+        desc: "Segundera máxima en todas las situaciones que se presenten: merienda, juntada express o ir a Pacheco al programa de Barassi."
+      }
+    ]
   },
   {
     id: "nuevo_personaje",
-    titulo: "3. MEJOR NUEVO PERSONAJE",
+    titulo: "2. MEJOR NUEVO PERSONAJE",
     descripcion: "Debutante absoluto en 2026 que entró directo a la cartelera titular.",
-    nominados: ["Nominado 1", "Nominado 2", "Nominado 3"]
+    imagen: "",
+    nominados: [
+      {
+        nombre: "Jazmín Miranda",
+        foto: "",
+        desc: "Mentora de todas mis habilidades proyeccionistas. Ese mes en Palermo compartiendo todos los horarios fue histórico. Miranda-Sensei por siempre."
+      },
+      {
+        nombre: "Tomás Bernal",
+        foto: "",
+        desc: "El gay más grande de la historia. Me hizo reír mucho y fue mi director de arte de la forma más random del mundo. Por siempre una hora y media de break."
+      },
+      {
+        nombre: "Camila Sassano",
+        foto: "",
+        desc: "Siempre atenta y esquizofrénica a las necesidades del complejo. Pero sobretodo conmigo, gracias Cami por todos los chocolatitos flan dulces y cosas con las que me endulzaste este año."
+      }
+    ]
+  },
+  {
+    id: "redencion_ano",
+    titulo: "3. REDENCIÓN DEL AÑO",
+    descripcion: "El arco de personaje que venía en la lona o conflictuado y la dio vuelta.",
+    imagen: "",
+    nominados: [
+      {
+        nombre: "Delfina Carrencá",
+        foto: "",
+        desc: "No voy a poner ni descripción acá vótenla es obvio que gana ella."
+      },
+      {
+        nombre: "Tomás Suárez",
+        foto: "",
+        desc: "Terminamos medio conflictuados nuestro último rodaje, pero el Duque, con su compostura absoluta, me mandó a mamar y metió todos los cortos al Festival de Mar del Plata. Soy un burro de mierda y lo lloro."
+      },
+      {
+        nombre: "Ludmila Ben",
+        foto: "",
+        desc: "Después de proponer muchos visionados berretas en MDQ, nos llevó a ver El Fantasma de la Ópera a las doce de la noche. La película más hot y bizarra de la historia. Enorme momento."
+      }
+    ]
   },
   {
     id: "revelacion_ano",
     titulo: "4. REVELACIÓN DEL AÑO",
     descripcion: "Ya estaba en el radar de antes, pero en 2026 pegó el batacazo y se volvió clave.",
-    nominados: ["Nominado 1", "Nominado 2", "Nominado 3"]
-  },
-  {
-    id: "redencion_ano",
-    titulo: "5. REDENCIÓN DEL AÑO",
-    descripcion: "El arco de personaje que venía en la lona o desaparecido y la dio vuelta.",
-    nominados: ["Nominado 1", "Nominado 2", "Nominado 3"]
-  },
-  {
-    id: "mejor_duo",
-    titulo: "6. MEJOR DÚO",
-    descripcion: "La dupla dinamita de la temporada.",
-    nominados: ["Dupla 1", "Dupla 2", "Dupla 3"]
-  },
-  {
-    id: "pareja_ano",
-    titulo: "7. PAREJA DEL AÑO",
-    descripcion: "El clásico de alfombra roja de Pepemania.",
-    nominados: ["Pareja 1", "Pareja 2", "Pareja 3"]
+    imagen: "",
+    nominados: [
+      {
+        nombre: "Sol Pulpeiro",
+        foto: "",
+        desc: "No sé por qué vino a mi cumpleaños el último año y no cruzamos ni una palabra. Un spot de ESP nos unió, y este año pulpito fue vital para mi cordura."
+      },
+      {
+        nombre: "Manuel Martínez",
+        foto: "",
+        desc: "Con un amigo de tantos años a veces es difícil encontrar nuevas facetas. Descubrí que este tipo es el mejor guionista de la historia. Emociona."
+      },
+      {
+        nombre: "Nicolás Santana",
+        foto: "",
+        desc: "En mi re putísima vida imaginé que iba a terminar abriendo el cine de Jumbo con mi amiguito de la secundaria que hablamos gracias a Minecraft y Alexelcapo. Mi ídolo."
+      }
+    ]
   },
   {
     id: "mejor_productora",
-    titulo: "8. MEJOR PRODUCTORA",
+    titulo: "5. MEJOR PRODUCTORA",
     descripcion: "El equipo, rodaje o junta organizadora detrás de los mejores despliegues del año.",
-    nominados: ["Productora / Equipo 1", "Productora / Equipo 2", "Productora / Equipo 3"]
-  },
-  {
-    id: "mejor_noche",
-    titulo: "9. MEJOR NOCHE",
-    descripcion: "La salida, previa, festichola o juntada épica de 2026.",
-    nominados: ["Noche 1", "Noche 2", "Noche 3"]
-  },
-  {
-    id: "extranjero_ano",
-    titulo: "10. EXTRANJERO DEL AÑO",
-    descripcion: "El representante internacional de esta edición.",
-    nominados: ["Nominado 1", "Nominado 2", "Nominado 3"]
-  },
-  {
-    id: "heroe_ano",
-    titulo: "11. HÉROE DEL AÑO",
-    descripcion: "La persona que dio la anécdota definitiva salvando las papas en un momento único de 2026.",
-    nominados: ["Nominado 1", "Nominado 2", "Nominado 3"]
-  },
-  {
-    id: "trayectoria",
-    titulo: "12. PREMIO A LA TRAYECTORIA",
-    descripcion: "Reconocimiento pesado a los históricos e incondicionales de todas las ediciones.",
-    nominados: ["Histórico 1", "Histórico 2", "Histórico 3"]
+    imagen: "",
+    nominados: [
+      {
+        nombre: "Eugenia Ciapparelli",
+        foto: "",
+        desc: "El año pasado lo ganó por ir codo a codo a hacer la tesis de las mil yardas en la peluquería. Este año está nominada por seguirle respondiendo al director de ese corto. Yo elegí fingir demencia."
+      },
+      {
+        nombre: "Juana Olmedo",
+        foto: "",
+        desc: "Mansilla, ENERC Se Proyecta y Vas a rezarme. Espalda con espalda en todos los proyectos del año."
+      },
+      {
+        nombre: "Uma Corengia",
+        foto: "",
+        desc: "\"Pañuelito verde\" le gritó un genio cuando no quería que filmemos en la puerta de su casa. La mujer por la que me pelearía con todos los transeúntes del planeta."
+      }
+    ]
   }
 ];
