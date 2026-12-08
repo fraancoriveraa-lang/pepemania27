@@ -333,7 +333,7 @@ const TERNAS = [
     nominados: [
       {
         nombre: "Nicolás Santana",
-        foto: "",
+        foto: "nicompañero.png",
         desc: "En la secundaria era medio boludo, pero en el laburo, después de tantos años sin convivir tanto el día a día, confirmé que es boludo completo. Gracias Nico."
       },
       {
