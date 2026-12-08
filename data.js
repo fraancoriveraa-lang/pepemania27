@@ -439,5 +439,169 @@ const TERNAS = [
         desc: "\"Pañuelito verde\" le gritó un genio cuando no quería que filmemos en la puerta de su casa. La mujer por la que me pelearía con todos los transeúntes del planeta."
       }
     ]
+  },
+  {
+    id: "mejor_evento",
+    titulo: "6. MEJOR EVENTO",
+    descripcion: "La fiesta, salón o juntada más épica de la temporada 2026.",
+    imagen: "",
+    nominados: [
+      {
+        nombre: "Gonzalo Mosqueda",
+        foto: "",
+        desc: "Cuartos de final del Mundial vs Suiza. Este tipazo nos invitó a los 50 de la madre en un salón en Lomas. Se cortó la luz en pleno partido, pero al final se pudo reconectar y vivir la gloria mundialista. Me puse muy en pedo y no me acuerdo más nada."
+      },
+      {
+        nombre: "Cula y Chocho",
+        foto: "",
+        desc: "Los hermanitos escorpio festejaron sus 27 en la clásica terraza de Farrell en un magnoevento con todos los lujos. Me gané un vaso y todo."
+      },
+      {
+        nombre: "Clara Bordoy",
+        foto: "",
+        desc: "El insoportable calor de verano fue vencido un día gracias a la enorme quinta que alquiló Clara para su cumpleaños. Enorme festejo."
+      }
+    ]
+  },
+  {
+    id: "extranjero_ano",
+    titulo: "7. EXTRANJERO DEL AÑO",
+    descripcion: "El representante internacional de esta edición.",
+    imagen: "",
+    nominados: [
+      {
+        nombre: "Florencia Ubiedo",
+        foto: "",
+        desc: "La técnica uruguaya que me enseñó a cambiar cerámicas. Estoy seguro que me enseñó más cosas pero ya me olvidé."
+      },
+      {
+        nombre: "Angélica Marcano",
+        foto: "",
+        desc: "Vigente campeona del Pepón de Diamante. La persona más fotografiada de mi año. La venezolana de mi vida."
+      },
+      {
+        nombre: "Brian Fernández",
+        foto: "",
+        desc: "Nos ilusionamos un momento cuando Bolivia casi llega al Mundial. Recuerdo el éxtasis que manejaba este chad."
+      }
+    ]
+  },
+  {
+    id: "mejor_duo",
+    titulo: "8. MEJOR DÚO",
+    descripcion: "La dupla dinamita de la temporada.",
+    imagen: "",
+    nominados: [
+      {
+        nombre: "Manuel Martínez",
+        foto: "",
+        desc: "Gran guionista, mejor botlaner. Si está este genio en el team sabés que te olvidás de gankear la línea. Así terminamos perdiendo también."
+      },
+      {
+        nombre: "Luciano Velázquez",
+        foto: "",
+        desc: "Dúo dinámico. En el LoL y en la vida. Se puede compartir la línea, la pizza y la parrilla. Pero nunca la habilidad, ahí le doy mil vueltas."
+      },
+      {
+        nombre: "Camilo Romero",
+        foto: "",
+        desc: "Siempre me escucha con confianza, y aún dudando, pickeo Cho'Gath jungla. Ganamos todas las partidas. Gracias Milo por ser mi compañero de mil teamfights."
+      }
+    ]
+  },
+  {
+    id: "mejor_anecdota",
+    titulo: "9. MEJOR ANÉCDOTA",
+    descripcion: "Los momentos más irrepetibles e históricos de 2026.",
+    imagen: "",
+    nominados: [
+      {
+        nombre: "Luana y Lauti",
+        foto: "",
+        desc: "De la absoluta nada me llamaron a competir al programa de Barassi. Tuve que armar en tiempo récord una tribuna histórica. Luana y Lauti aceptaron la misión, y me vieron ganar 2 palitos en frente de la televisión nacional. HISTÓRICO."
+      },
+      {
+        nombre: "Franxeneize",
+        foto: "",
+        desc: "Fui a tomar un café con él antes del show de la WWE y descubrimos que SETH FREAKIN ROLLINS se estaba alojando de trampa en su hotel. Foto y café histórico."
+      },
+      {
+        nombre: "Brian Fernández",
+        foto: "",
+        desc: "Este año hicimos el prode mundialista por primera vez. Todo un mes poniendo resultados y siguiendo día a día la intensidad. El ganador fue este genio, al que muchos no le pasaron la plata. Lo re cagaron pobre. Pero qué mes del carajo."
+      }
+    ]
+  },
+  {
+    id: "heroe_ano",
+    titulo: "10. HÉROE DEL AÑO",
+    descripcion: "La persona que dio la anécdota definitiva salvando las papas en un momento único de 2026.",
+    imagen: "",
+    nominados: [
+      {
+        nombre: "Uma Corengia",
+        foto: "",
+        desc: "El boludo del ex presidente del Centro de Estudiantes exportó mal los DCPs. Esta genia apareció sobre la hora con su auto para salvar la proyección más caótica de la historia de ENERC Se Proyecta."
+      },
+      {
+        nombre: "Gonzalo Mosqueda",
+        foto: "",
+        desc: "A principio de año me puse una meta: mudarme sí o sí. Este genio movió las fichas, y ya estoy a un paso de lograrlo. Dale regalame 2 meses de alquiler porfa."
+      },
+      {
+        nombre: "Renata Giudice",
+        foto: "",
+        desc: "Teníamos solo 5 entradas para ver La bola negra en MDQ y éramos 6. Por cosas del destino, el director del festival no podía ir y mandó a Rena a presentar. Me agarró y me metió por el escenario del Auditorium en medio del caos por la gente que se estaba quedando afuera. Creo que me dormí viendo la peli, pero la hazaña fue histórica."
+      }
+    ]
+  },
+  {
+    id: "trayectoria",
+    titulo: "11. PREMIO A LA TRAYECTORIA",
+    descripcion: "Reconocimiento por tantos años de lealtad y fidelidad al Pepismo. Capaz no hubo algo puntual este año pero sí estuvieron SIEMPRE PRESENTES, bancando cuando había que bancar.",
+    imagen: "",
+    nominados: [
+      { nombre: "Luciano Velázquez", foto: "", desc: "" },
+      { nombre: "Fátima Scerbo", foto: "", desc: "" },
+      { nombre: "Tomás Quinteros", foto: "", desc: "" }
+    ]
+  },
+  {
+    id: "pepon_diamante",
+    titulo: "12. PREMIO PEPÓN DE DIAMANTE (PERSONAJE DEL AÑO)",
+    descripcion: "El Main Event. El único trofeo físico grande de la noche, a criterio absoluto del jurado sobre quién marcó mi 2026.",
+    imagen: "",
+    nominados: [
+      {
+        nombre: "Nicolás Santana",
+        foto: "",
+        desc: "Por un grandísimo año trabajando juntos en la cabina de Proyección, limpiando polvo, recalibrando lámparas, y viboreando en los pasillos."
+      },
+      {
+        nombre: "Juana Olmedo",
+        foto: "",
+        desc: "Compañera de todos los proyectos que hice este año: el desarrollo de mi primer largometraje, mi último ENERC Se Proyecta, y un videoclip falopero. Guerrera absoluta."
+      },
+      {
+        nombre: "Manuel Martínez",
+        foto: "",
+        desc: "Este diseñador audiovisual se subió y arrancamos con nuestro primer largometraje codo a codo, y encima me carreó en el LoL como nunca."
+      },
+      {
+        nombre: "Luciano Velázquez",
+        foto: "",
+        desc: "LUCHITO VELÁZQUEZ SIEMPRE PRESENTE"
+      },
+      {
+        nombre: "Delfina Carrencá",
+        foto: "",
+        desc: "Mi máxima cómplice desde 2022, después de una semana histórica en la Feliz nos despedimos de la ENERC a lo grande. Suena 'Hay un cuento'."
+      },
+      {
+        nombre: "Sol Pulpeiro",
+        foto: "",
+        desc: "Underdog. La persona que más me hizo reír en el año. Al final las mujeres sí son graciosas. Meter esas stacker a Yo narciso fue la mejor decisión del mundo."
+      }
+    ]
   }
 ];
