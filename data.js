@@ -3,8 +3,8 @@ const EVENT_CONFIG = {
   subtitulo: "LA GALA DEFINITIVA DE FIN DE AÑO",
   // Cuando cierres fecha y lugar, editás estas 3 líneas y subís el cambio:
   fecha: "VIERNES 18 DE DICIEMBRE 2026",
-  hora: "23:00 HS",
-  lugar: "LOCACIÓN CLASIFICADA (Se libera a los acreditados)",
+  hora: "A partir de las 22:00 HS",
+  lugar: "UNANUE 5545 (LUGANO)",
   premioProde: "CAJA NAVIDEÑA OFICIAL PEPEMANIA 27",
   premioMayor: "PREMIO PEPÓN DE DIAMANTE",
   // Pegá acá adentro de las comillas la URL que copiaste de Google Apps Script:
