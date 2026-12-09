@@ -1,6 +1,6 @@
 const EVENT_CONFIG = {
   titulo: "PEPEMANIA 27",
-  subtitulo: "LA GALA DEFINITIVA DE FIN DE AÑO",
+  subtitulo: "ULTIMA PEPEMANIA · LA GALA DEFINITIVA DE FIN DE AÑO",
   // Cuando cierres fecha y lugar, editás estas 3 líneas y subís el cambio:
   fecha: "VIERNES 18 DE DICIEMBRE 2026",
   hora: "A partir de las 22:00 HS",
@@ -16,8 +16,8 @@ const EVENT_CONFIG = {
 const INVITADOS = [
   {
     nombre: "Franco 'Pepe' Rivera",
-    rol: "PRODUCTOR DEL EVENTO",
-    bajada: "El dueño del circo. 27 años sobreviviendo al cine y a las cabinas."
+    rol: "PRODUCTOR",
+    bajada: "Una última Pepemania."
   },
   {
     nombre: "Angélica Marcano",
@@ -607,6 +607,10 @@ const TERNAS = [
 ];
 // PREGUNTAS FRECUENTES (FAQ)
 const FAQS = [
+  {
+    pregunta: "¿Última Pepemania?",
+    respuesta: "Me mudo el mes que viene y es hora de enfocar mis ahorros en objetivos a largo plazo 🥀 así que quiero cerrar esta trilogía como se debe: con una noche de escabio, música y pileta con ustedes 💝"
+  },
   {
     pregunta: "¿Qué horario es?",
     respuesta: "Alquilé el establecimiento hasta las 08 am. Podés irte cuando se haga de día, cuando salgan los bondis, cuando vos quieras, mientras te vayas antes de esa hora y yo entregue el lugar inmaculado genial. Tampoco hace falta que llegues a las 22, hace lo que te quede mejor."
