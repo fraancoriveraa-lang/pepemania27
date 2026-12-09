@@ -48,7 +48,7 @@
       PEPEMANIA 27
     </h1>
     <p id="ev-subtitulo" class="mt-2 text-sm sm:text-base font-semibold tracking-widest gold-text uppercase">
-      LA GALA DEFINITIVA DE FIN DE AÑO
+      ÚLTIMA PEPEMANIA
     </p>
 
     <!-- COORDENADAS -->
@@ -87,13 +87,14 @@
       </div>
 
       <div class="space-y-4">
-        <div>
+        <div class="relative">
           <label class="block text-xs font-bold uppercase tracking-wider text-zinc-400 mb-1">
-            Buscá tu nombre en la lista de invitados:
+            Escribí tu nombre (mínimo 3 letras) para buscar tu pase:
           </label>
-          <select id="select-invitado" class="w-full bg-zinc-950 border border-red-700/60 rounded-lg p-3 text-white font-semibold focus:outline-none focus:border-yellow-400">
-            <option value="">-- Seleccioná tu nombre --</option>
-          </select>
+          <input type="text" id="input-busqueda-invitado" autocomplete="off" placeholder="Ej: Nicolás..." class="w-full bg-zinc-950 border border-red-700/60 rounded-lg p-3 text-white font-semibold focus:outline-none focus:border-yellow-400" />
+          
+          <!-- LISTA DE SUGERENCIAS DINÁMICAS -->
+          <div id="lista-sugerencias" class="hidden mt-1 bg-zinc-950 border border-yellow-500/60 rounded-lg overflow-hidden shadow-2xl divide-y divide-zinc-800"></div>
         </div>
 
         <div id="panel-credencial" class="hidden space-y-5 pt-2">
@@ -174,7 +175,7 @@
       FAQS.forEach((item, index) => {
         const details = document.createElement("details");
         details.className = "group bg-zinc-950/90 border border-zinc-800 open:border-yellow-500/60 rounded-lg transition";
-        if (index === 0) details.open = true; // Deja la primera abierta como muestra
+        if (index === 0) details.open = true;
         details.innerHTML = `
           <summary class="flex items-center justify-between p-4 cursor-pointer font-bold text-sm sm:text-base text-yellow-400 group-open:text-white select-none">
             <span>${item.pregunta}</span>
@@ -190,13 +191,67 @@
       document.getElementById("seccion-faq").classList.add("hidden");
     }
 
-    // Poblar lista de invitados
-    const selectInvitado = document.getElementById("select-invitado");
-    INVITADOS.forEach((inv, idx) => {
-      const opt = document.createElement("option");
-      opt.value = idx;
-      opt.textContent = inv.nombre;
-      selectInvitado.appendChild(opt);
+    // Buscador predictivo de invitados (mínimo 3 letras + pase genérico)
+    const inputBusqueda = document.getElementById("input-busqueda-invitado");
+    const listaSugerencias = document.getElementById("lista-sugerencias");
+    let fotoUsuario = null;
+    let invitadoActual = null;
+
+    function normalizarTexto(str) {
+      return str.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
+    }
+
+    function seleccionarInvitado(objInvitado) {
+      invitadoActual = objInvitado;
+      inputBusqueda.value = objInvitado.nombre;
+      listaSugerencias.classList.add("hidden");
+      document.getElementById("panel-credencial").classList.remove("hidden");
+      document.getElementById("seccion-prode").classList.remove("hidden");
+      dibujarCredencial();
+    }
+
+    inputBusqueda.addEventListener("input", () => {
+      const textoCrudo = inputBusqueda.value.trim();
+      const query = normalizarTexto(textoCrudo);
+      listaSugerencias.innerHTML = "";
+
+      if (query.length < 3) {
+        listaSugerencias.classList.add("hidden");
+        return;
+      }
+
+      const coincidencias = INVITADOS.filter(inv => normalizarTexto(inv.nombre).includes(query));
+
+      coincidencias.forEach(inv => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "w-full text-left px-4 py-3 hover:bg-red-950/60 transition flex items-center justify-between";
+        btn.innerHTML = `
+          <span class="font-bold text-white text-sm">${inv.nombre}</span>
+          <span class="text-[10px] font-extrabold uppercase px-2 py-0.5 rounded bg-yellow-500/20 text-yellow-400">ACREDITAR</span>
+        `;
+        btn.addEventListener("click", () => seleccionarInvitado(inv));
+        listaSugerencias.appendChild(btn);
+      });
+
+      // Opción genérica para invitados sumados a último momento
+      const btnGenerico = document.createElement("button");
+      btnGenerico.type = "button";
+      btnGenerico.className = "w-full text-left px-4 py-3 bg-zinc-900/70 hover:bg-zinc-800 transition flex items-center justify-between";
+      btnGenerico.innerHTML = `
+        <span class="text-xs text-zinc-300">¿No figurás en la lista? Entrar como <strong class="text-white">"${textoCrudo}"</strong></span>
+        <span class="text-[10px] font-extrabold uppercase px-2 py-0.5 rounded bg-zinc-700 text-zinc-200 shrink-0 ml-2">PASE EXPRESS</span>
+      `;
+      btnGenerico.addEventListener("click", () => {
+        seleccionarInvitado({
+          nombre: textoCrudo,
+          rol: "INVITADO ESPECIAL · ÚLTIMO MOMENTO",
+          bajada: "Acreditación express habilitada por el Showrunner. Prohibido caer con las manos vacías."
+        });
+      });
+      listaSugerencias.appendChild(btnGenerico);
+
+      listaSugerencias.classList.remove("hidden");
     });
 
     // Renderizar ternas con tarjetas de foto + descripción
@@ -253,8 +308,6 @@
     // Lógica del Canvas de Credencial VIP
     const canvas = document.getElementById("badge-canvas");
     const ctx = canvas.getContext("2d");
-    let fotoUsuario = null;
-    let invitadoActual = null;
 
     function wrapText(context, text, x, y, maxWidth, lineHeight) {
       const words = text.split(' ');
@@ -343,19 +396,6 @@
       ctx.font = "bold 18px Inter, sans-serif";
       ctx.fillText("PASE INTRANSFERIBLE · DICIEMBRE 2026", 270, 793);
     }
-
-    selectInvitado.addEventListener("change", (e) => {
-      const val = e.target.value;
-      if (val === "") {
-        document.getElementById("panel-credencial").classList.add("hidden");
-        document.getElementById("seccion-prode").classList.add("hidden");
-        return;
-      }
-      invitadoActual = INVITADOS[val];
-      document.getElementById("panel-credencial").classList.remove("hidden");
-      document.getElementById("seccion-prode").classList.remove("hidden");
-      dibujarCredencial();
-    });
 
     document.getElementById("input-foto").addEventListener("change", (e) => {
       const file = e.target.files[0];
