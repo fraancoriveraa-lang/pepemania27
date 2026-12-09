@@ -605,3 +605,34 @@ const TERNAS = [
     ]
   }
 ];
+// PREGUNTAS FRECUENTES (FAQ)
+const FAQS = [
+  {
+    pregunta: "¿Qué horario es?",
+    respuesta: "Alquilé el establecimiento hasta las 08 am. Podés irte cuando se haga de día, cuando salgan los bondis, cuando vos quieras, mientras te vayas antes de esa hora y yo entregue el lugar inmaculado genial. Tampoco hace falta que llegues a las 22, hace lo que te quede mejor."
+  },
+  {
+    pregunta: "¿Cómo voy?",
+    respuesta: "Mirá gordo no está muy lejos y te estoy ofreciendo 10 horas de pileta. Ponete de acuerdo con otros 3 y tomate un Uber hijo de puta. Si no tenés el 101, 114 y 150."
+  },
+  {
+    pregunta: "¿Puedo ir con alguien?",
+    respuesta: "No. Alquilé acordando una cantidad de gente. Sí podés decirme obvio y si se libera un lugar te aviso. Pero no caigas sin avisar con alguien."
+  },
+  {
+    pregunta: "¿Qué es la contribución solidaria?",
+    respuesta: "Me rompieron el orto con la quinta y me mudo el mes que viene, así que si querés regalarme algo y no sabés, o si sos simplemente un alma caritativa, acepto esos 10 mil. No pasa nada si no podés o si podés pasar menos, lo que me importa es que vengas y la pases bien!"
+  },
+  {
+    pregunta: "Bueno pero cual es tu alias",
+    respuesta: "pepeprodu"
+  },
+  {
+    pregunta: "Además de eso, ¿llevo algo?",
+    respuesta: "Siempre es bienvenido el escabio."
+  },
+  {
+    pregunta: "¿Ig del cumpleañero?",
+    respuesta: "Por favor chicas... todas las interesadas primero van a tener que almorzar con la nona y ella verá si aprueba o no. Aguante Taylor Swift."
+  }
+];
