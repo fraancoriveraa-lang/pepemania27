@@ -338,12 +338,12 @@ const TERNAS = [
       },
       {
         nombre: "Guadalupe Arellano",
-        foto: "",
+        foto: "guada.png",
         desc: "Mi oficial de servicios full time favorita. Siempre dispuesta a romperse la merienda y viborear en el podio. Betty para toda la vida."
       },
       {
         nombre: "Luana Lizarraga",
-        foto: "",
+        foto: "luana.png",
         desc: "Segundera máxima en todas las situaciones que se presenten: merienda, juntada express o ir a Pacheco al programa de Barassi."
       }
     ]
@@ -356,17 +356,17 @@ const TERNAS = [
     nominados: [
       {
         nombre: "Jazmín Miranda",
-        foto: "",
+        foto: "jaz.png",
         desc: "Mentora de todas mis habilidades proyeccionistas. Ese mes en Palermo compartiendo todos los horarios fue histórico. Miranda-Sensei por siempre."
       },
       {
         nombre: "Tomás Bernal",
-        foto: "",
+        foto: "tomib.png",
         desc: "El gay más grande de la historia. Me hizo reír mucho y fue mi director de arte de la forma más random del mundo. Por siempre una hora y media de break."
       },
       {
         nombre: "Camila Sassano",
-        foto: "",
+        foto: "cami.png",
         desc: "Siempre atenta y esquizofrénica a las necesidades del complejo. Pero sobretodo conmigo, gracias Cami por todos los chocolatitos flan dulces y cosas con las que me endulzaste este año."
       }
     ]
@@ -384,12 +384,12 @@ const TERNAS = [
       },
       {
         nombre: "Tomás Suárez",
-        foto: "",
+        foto: "tomis.png",
         desc: "Terminamos medio conflictuados nuestro último rodaje, pero el Duque, con su compostura absoluta, me mandó a mamar y metió todos los cortos al Festival de Mar del Plata. Soy un burro de mierda y lo lloro."
       },
       {
         nombre: "Ludmila Ben",
-        foto: "",
+        foto: "lud.png",
         desc: "Después de proponer muchos visionados berretas en MDQ, nos llevó a ver El Fantasma de la Ópera a las doce de la noche. La película más hot y bizarra de la historia. Enorme momento."
       }
     ]
@@ -402,17 +402,17 @@ const TERNAS = [
     nominados: [
       {
         nombre: "Sol Pulpeiro",
-        foto: "",
+        foto: "sol.png",
         desc: "No sé por qué vino a mi cumpleaños el último año y no cruzamos ni una palabra. Un spot de ESP nos unió, y este año pulpito fue vital para mi cordura."
       },
       {
         nombre: "Manuel Martínez",
-        foto: "",
+        foto: "manu.png",
         desc: "Con un amigo de tantos años a veces es difícil encontrar nuevas facetas. Descubrí que este tipo es el mejor guionista de la historia. Emociona."
       },
       {
         nombre: "Nicolás Santana",
-        foto: "",
+        foto: "nico.png",
         desc: "En mi re putísima vida imaginé que iba a terminar abriendo el cine de Jumbo con mi amiguito de la secundaria que hablamos gracias a Minecraft y Alexelcapo. Mi ídolo."
       }
     ]
@@ -425,17 +425,17 @@ const TERNAS = [
     nominados: [
       {
         nombre: "Eugenia Ciapparelli",
-        foto: "",
+        foto: "euge.png",
         desc: "El año pasado lo ganó por ir codo a codo a hacer la tesis de las mil yardas en la peluquería. Este año está nominada por seguirle respondiendo al director de ese corto. Yo elegí fingir demencia."
       },
       {
         nombre: "Juana Olmedo",
-        foto: "",
+        foto: "juana.png",
         desc: "Mansilla, ENERC Se Proyecta y Vas a rezarme. Espalda con espalda en todos los proyectos del año."
       },
       {
         nombre: "Uma Corengia",
-        foto: "",
+        foto: "uma.png",
         desc: "\"Pañuelito verde\" le gritó un genio cuando no quería que filmemos en la puerta de su casa. La mujer por la que me pelearía con todos los transeúntes del planeta."
       }
     ]
@@ -448,17 +448,17 @@ const TERNAS = [
     nominados: [
       {
         nombre: "Gonzalo Mosqueda",
-        foto: "",
+        foto: "gonza2.png",
         desc: "Cuartos de final del Mundial vs Suiza. Este tipazo nos invitó a los 50 de la madre en un salón en Lomas. Se cortó la luz en pleno partido, pero al final se pudo reconectar y vivir la gloria mundialista. Me puse muy en pedo y no me acuerdo más nada."
       },
       {
         nombre: "Cula y Chocho",
-        foto: "",
+        foto: "cucho.png",
         desc: "Los hermanitos escorpio festejaron sus 27 en la clásica terraza de Farrell en un magnoevento con todos los lujos. Me gané un vaso y todo."
       },
       {
         nombre: "Clara Bordoy",
-        foto: "",
+        foto: "clara.png",
         desc: "El insoportable calor de verano fue vencido un día gracias a la enorme quinta que alquiló Clara para su cumpleaños. Enorme festejo."
       }
     ]
@@ -471,17 +471,17 @@ const TERNAS = [
     nominados: [
       {
         nombre: "Florencia Ubiedo",
-        foto: "",
+        foto: "flor.png",
         desc: "La técnica uruguaya que me enseñó a cambiar cerámicas. Estoy seguro que me enseñó más cosas pero ya me olvidé."
       },
       {
         nombre: "Angélica Marcano",
-        foto: "",
+        foto: "ange.png",
         desc: "Vigente campeona del Pepón de Diamante. La persona más fotografiada de mi año. La venezolana de mi vida."
       },
       {
         nombre: "Brian Fernández",
-        foto: "",
+        foto: "brian.png",
         desc: "Nos ilusionamos un momento cuando Bolivia casi llega al Mundial. Recuerdo el éxtasis que manejaba este chad."
       }
     ]
@@ -494,7 +494,7 @@ const TERNAS = [
     nominados: [
       {
         nombre: "Manuel Martínez",
-        foto: "",
+        foto: "manu2.png",
         desc: "Gran guionista, mejor botlaner. Si está este genio en el team sabés que te olvidás de gankear la línea. Así terminamos perdiendo también."
       },
       {
