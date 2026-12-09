@@ -29,6 +29,8 @@
       background-color: #eab308;
       color: #000000;
     }
+    details > summary { list-style: none; }
+    details > summary::-webkit-details-marker { display: none; }
   </style>
 </head>
 <body class="min-h-screen pb-16">
@@ -67,6 +69,15 @@
   </header>
 
   <main class="max-w-3xl mx-auto px-4 mt-8 space-y-10">
+
+    <!-- SECCIÓN SIEMPRE VISIBLE: PREGUNTAS FRECUENTES -->
+    <section id="seccion-faq" class="card-glass p-6 rounded-xl shadow-2xl">
+      <div class="flex items-center justify-between border-b border-zinc-800 pb-3 mb-4">
+        <h2 class="font-title text-2xl sm:text-3xl text-white">PREGUNTAS FRECUENTES</h2>
+        <span class="text-xs font-bold px-2 py-1 bg-red-600/20 text-red-400 border border-red-600/40 rounded">INFO CLAVE</span>
+      </div>
+      <div id="contenedor-faqs" class="space-y-3"></div>
+    </section>
 
     <!-- PASO 1: IDENTIFICACIÓN Y CREDENCIAL VIP -->
     <section class="card-glass p-6 rounded-xl shadow-2xl">
@@ -155,6 +166,28 @@
       const imgPremio = document.getElementById("img-premio-prode");
       imgPremio.src = EVENT_CONFIG.imagenPremioProde;
       imgPremio.classList.remove("hidden");
+    }
+
+    // Renderizar Preguntas Frecuentes (FAQ)
+    const contenedorFaqs = document.getElementById("contenedor-faqs");
+    if (typeof FAQS !== "undefined" && FAQS.length > 0) {
+      FAQS.forEach((item, index) => {
+        const details = document.createElement("details");
+        details.className = "group bg-zinc-950/90 border border-zinc-800 open:border-yellow-500/60 rounded-lg transition";
+        if (index === 0) details.open = true; // Deja la primera abierta como muestra
+        details.innerHTML = `
+          <summary class="flex items-center justify-between p-4 cursor-pointer font-bold text-sm sm:text-base text-yellow-400 group-open:text-white select-none">
+            <span>${item.pregunta}</span>
+            <span class="text-red-500 font-extrabold text-lg transition-transform duration-200 group-open:rotate-45">+</span>
+          </summary>
+          <div class="px-4 pb-4 text-xs sm:text-sm text-zinc-300 leading-relaxed border-t border-zinc-800/70 pt-3">
+            ${item.respuesta}
+          </div>
+        `;
+        contenedorFaqs.appendChild(details);
+      });
+    } else {
+      document.getElementById("seccion-faq").classList.add("hidden");
     }
 
     // Poblar lista de invitados
