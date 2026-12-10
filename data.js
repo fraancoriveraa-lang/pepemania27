@@ -622,7 +622,7 @@ const TERNAS = [
     id: "pepon_diamante",
     titulo: "12. PREMIO PEPÓN DE DIAMANTE (PERSONAJE DEL AÑO)",
     descripcion: "El Main Event, dedicado a quienes más me rompieron las pelotas este año.",
-    imagen: "",
+    imagen: "PREMIO PEPON DE DIAMANTE.png",
     nominados: [
       {
         nombre: "Nicolás Santana",
