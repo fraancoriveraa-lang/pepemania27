@@ -642,7 +642,7 @@ const TERNAS = [
       {
         nombre: "Luciano Velázquez",
         foto: "lucho2.png",
-        desc: "LUCHITO VELÁZQUEZ SIEMPRE PRESENTE"
+        desc: "Mi mayor confidente, compañero de aventuras y de teamfights. También hace rico el asado. Un año más: Siempre Presente."
       },
       {
         nombre: "Delfina Carrencá",
