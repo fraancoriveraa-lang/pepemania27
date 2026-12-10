@@ -32,7 +32,8 @@ const INVITADOS = [
   {
     nombre: "Brenda López",
     rol: "PERSONAJE HISTÓRICO",
-    bajada: "Bancando el Pepismo antes que siquiera exista."
+    bajada: "Bancando el Pepismo antes que siquiera exista.",
+    prode: false
   },
   {
     nombre: "Camila Sassano",
@@ -43,6 +44,12 @@ const INVITADOS = [
     nombre: "Camilo Romero",
     rol: "UBER PREMIUM",
     bajada: "Obligado a llevar al cumpleañero a la casa si así lo requiere. Y me tiene que regalar el premio pepón."
+  },
+  {
+    nombre: "Candela Soto",
+    rol: "ACTRIZ TRIPLE AMENAZA",
+    bajada: "Acceso total a la ÚLTIMA PEPEMANIA.",
+    prode: false
   },
   {
     nombre: "Catalina Siri",
@@ -97,7 +104,8 @@ const INVITADOS = [
   {
     nombre: "Félix Wolff",
     rol: "EL LOBO MÁS RÁPIDO DEL OESTE",
-    bajada: "Tiene porro encima. No duden."
+    bajada: "Tiene porro encima. No duden.",
+    prode: false
   },
   {
     nombre: "Fiorella Guzmán",
@@ -117,12 +125,19 @@ const INVITADOS = [
   {
     nombre: "Gabriel González Monasterios",
     rol: "MONTAJISTA HOT",
-    bajada: "Prohíbido tener un debate de cine muy complejo después de la 1 AM. Porfa te pido Gabi."
+    bajada: "Prohíbido tener un debate de cine muy complejo después de la 1 AM. Porfa te pido Gabi.",
+    prode: false
   },
   {
     nombre: "Gabriel Pezzuto",
     rol: "CABRA DE VENTAS",
     bajada: "Pedile que te haga su pitch de ventas. El puto GOAT de los coleccionables."
+  },
+  {
+    nombre: "Giuliana Ceccheto",
+    rol: "VENDEDORA DE SAMSUNG",
+    bajada: "Acceso total a la ÚLTIMA PEPEMANIA.",
+    prode: false
   },
   {
     nombre: "Gonzalo Mosqueda",
@@ -137,7 +152,8 @@ const INVITADOS = [
   {
     nombre: "Iván Castro",
     rol: "KEY GRIP",
-    bajada: "Tiene que si o si tirarse sus famosos pasos una vez en la noche."
+    bajada: "Tiene que si o si tirarse sus famosos pasos una vez en la noche.",
+    prode: false
   },
   {
     nombre: "Jazmín Miranda",
@@ -162,12 +178,14 @@ const INVITADOS = [
   {
     nombre: "Lisandro Tapia",
     rol: "SONIDISTA GENIO",
-    bajada: "Si fallan los parlantes, contactar a este genio."
+    bajada: "Si fallan los parlantes, contactar a este genio.",
+    prode: false
   },
   {
     nombre: "Lucila Laureano",
     rol: "GAFFER ESTRELLA",
-    bajada: "Si fallan las luces, contactar a esta genia."
+    bajada: "Si fallan las luces, contactar a esta genia.",
+    prode: false
   },
   {
     nombre: "Luana Lizarraga",
@@ -182,7 +200,7 @@ const INVITADOS = [
   {
     nombre: "Ludmila Abril Ben",
     rol: "EGRESHADA ESTRESHADA",
-    bajada: "NO le pregunten por trabajo. Habilitada a renunciar en este momento."
+    bajada: "NO le pregunten por el trabajo. Cerrando ciclos."
   },
   {
     nombre: "Macarena Correa",
@@ -220,6 +238,16 @@ const INVITADOS = [
     bajada: "Habilitado para armar un juego de azar durante la noche. Él no puede participar."
   },
   {
+    nombre: "Nacho Concaro",
+    rol: "DIRECTOR DE ARTE",
+    bajada: "Ambientador todo terreno de peluquerías."
+  },
+  {
+    nombre: "Nazareno Lico",
+    rol: "DADDY YANKEE",
+    bajada: "Acceso total a la ÚLTIMA PEPEMANIA."
+  },
+  {
     nombre: "Nicolás Santana",
     rol: "PROYECCIONISTA",
     bajada: "Vale por que Pepe haga todos los mantenimientos del mes (válido del 04/01 al 20/01)."
@@ -237,12 +265,14 @@ const INVITADOS = [
   {
     nombre: "Rayen Curtoni",
     rol: "DIRECTORA FANTÁSTICA",
-    bajada: "Manifiesta fiesta todo el tiempo. Fiestera mal."
+    bajada: "Manifiesta fiesta todo el tiempo. Fiestera mal.",
+    prode: false
   },
   {
     nombre: "Santiago Bianchi",
     rol: "EL SILENCIOSO",
-    bajada: "Un tipo tranquilo. No lo jodan. Deja un toque los rodajes Bianchi."
+    bajada: "Un tipo tranquilo. No lo jodan. Deja un toque los rodajes Bianchi.",
+    prode: false
   },
   {
     nombre: "Santiago García Núñez",
@@ -262,7 +292,8 @@ const INVITADOS = [
   {
     nombre: "Teo Alazraqui",
     rol: "TOBA",
-    bajada: "Histórico viaje a Málaga. Paula Massa descubrió al GOAT."
+    bajada: "Acceso total a la ÚLTIMA PEPEMANIA.",
+    prode: false
   },
   {
     nombre: "Titi Maetta",
@@ -328,7 +359,7 @@ const TERNAS = [
   {
     id: "mejor_companero",
     titulo: "1. MEJOR COMPAÑERO",
-    descripcion: "Exclusivo del mundo laboral y las trincheras de proyección.",
+    descripcion: "A ese compañero CINEMARK que bancó los muy laboriosos y tediosos turnos.",
     imagen: "",
     nominados: [
       {
@@ -379,8 +410,8 @@ const TERNAS = [
     nominados: [
       {
         nombre: "Delfina Carrencá",
-        foto: "",
-        desc: "No voy a poner ni descripción acá vótenla es obvio que gana ella."
+        foto: "del.png",
+        desc: "Diría que es obvio que es la ganadora pero se va a MIAMI mientras sucede la Pepemania así que capaz no se redimió nada (gana igual)"
       },
       {
         nombre: "Tomás Suárez",
@@ -397,7 +428,7 @@ const TERNAS = [
   {
     id: "revelacion_ano",
     titulo: "4. REVELACIÓN DEL AÑO",
-    descripcion: "Ya estaba en el radar de antes, pero en 2026 pegó el batacazo y se volvió clave.",
+    descripcion: "Metió en 2026 un batacazo y se volvió clave.",
     imagen: "",
     nominados: [
       {
@@ -420,7 +451,7 @@ const TERNAS = [
   {
     id: "mejor_productora",
     titulo: "5. MEJOR PRODUCTORA",
-    descripcion: "El equipo, rodaje o junta organizadora detrás de los mejores despliegues del año.",
+    descripcion: "La mujer detrás de los mejores despliegues del año.",
     imagen: "",
     nominados: [
       {
@@ -443,7 +474,7 @@ const TERNAS = [
   {
     id: "mejor_evento",
     titulo: "6. MEJOR EVENTO",
-    descripcion: "La fiesta, salón o juntada más épica de la temporada 2026.",
+    descripcion: "La fiesta más épica de la temporada 2026.",
     imagen: "",
     nominados: [
       {
@@ -466,7 +497,7 @@ const TERNAS = [
   {
     id: "extranjero_ano",
     titulo: "7. EXTRANJERO DEL AÑO",
-    descripcion: "El representante internacional de esta edición.",
+    descripcion: "El representante internacional de esta edición. Siempre presente.",
     imagen: "",
     nominados: [
       {
@@ -489,7 +520,7 @@ const TERNAS = [
   {
     id: "mejor_duo",
     titulo: "8. MEJOR DÚO",
-    descripcion: "La dupla dinamita de la temporada.",
+    descripcion: "Mi dupla dinamita de la season.",
     imagen: "",
     nominados: [
       {
@@ -499,12 +530,12 @@ const TERNAS = [
       },
       {
         nombre: "Luciano Velázquez",
-        foto: "",
+        foto: "lucho.png",
         desc: "Dúo dinámico. En el LoL y en la vida. Se puede compartir la línea, la pizza y la parrilla. Pero nunca la habilidad, ahí le doy mil vueltas."
       },
       {
         nombre: "Camilo Romero",
-        foto: "",
+        foto: "milo.png",
         desc: "Siempre me escucha con confianza, y aún dudando, pickeo Cho'Gath jungla. Ganamos todas las partidas. Gracias Milo por ser mi compañero de mil teamfights."
       }
     ]
@@ -517,17 +548,17 @@ const TERNAS = [
     nominados: [
       {
         nombre: "Luana y Lauti",
-        foto: "",
+        foto: "lula.png",
         desc: "De la absoluta nada me llamaron a competir al programa de Barassi. Tuve que armar en tiempo récord una tribuna histórica. Luana y Lauti aceptaron la misión, y me vieron ganar 2 palitos en frente de la televisión nacional. HISTÓRICO."
       },
       {
         nombre: "Franxeneize",
-        foto: "",
+        foto: "franx.png",
         desc: "Fui a tomar un café con él antes del show de la WWE y descubrimos que SETH FREAKIN ROLLINS se estaba alojando de trampa en su hotel. Foto y café histórico."
       },
       {
         nombre: "Brian Fernández",
-        foto: "",
+        foto: "brian2.png",
         desc: "Este año hicimos el prode mundialista por primera vez. Todo un mes poniendo resultados y siguiendo día a día la intensidad. El ganador fue este genio, al que muchos no le pasaron la plata. Lo re cagaron pobre. Pero qué mes del carajo."
       }
     ]
@@ -540,17 +571,17 @@ const TERNAS = [
     nominados: [
       {
         nombre: "Uma Corengia",
-        foto: "",
+        foto: "uma2.png",
         desc: "El boludo del ex presidente del Centro de Estudiantes exportó mal los DCPs. Esta genia apareció sobre la hora con su auto para salvar la proyección más caótica de la historia de ENERC Se Proyecta."
       },
       {
         nombre: "Gonzalo Mosqueda",
-        foto: "",
+        foto: "gonza3.png",
         desc: "A principio de año me puse una meta: mudarme sí o sí. Este genio movió las fichas, y ya estoy a un paso de lograrlo. Dale regalame 2 meses de alquiler porfa."
       },
       {
         nombre: "Renata Giudice",
-        foto: "",
+        foto: "rena.png",
         desc: "Teníamos solo 5 entradas para ver La bola negra en MDQ y éramos 6. Por cosas del destino, el director del festival no podía ir y mandó a Rena a presentar. Me agarró y me metió por el escenario del Auditorium en medio del caos por la gente que se estaba quedando afuera. Creo que me dormí viendo la peli, pero la hazaña fue histórica."
       }
     ]
@@ -561,45 +592,45 @@ const TERNAS = [
     descripcion: "Reconocimiento por tantos años de lealtad y fidelidad al Pepismo. Capaz no hubo algo puntual este año pero sí estuvieron SIEMPRE PRESENTES, bancando cuando había que bancar.",
     imagen: "",
     nominados: [
-      { nombre: "Luciano Velázquez", foto: "", desc: "" },
-      { nombre: "Fátima Scerbo", foto: "", desc: "" },
-      { nombre: "Tomás Quinteros", foto: "", desc: "" }
+      { nombre: "Luciano Velázquez", foto: "lucho2.png", desc: "" },
+      { nombre: "Fátima Scerbo", foto: "fati.png", desc: "" },
+      { nombre: "Tomás Quinteros", foto: "tomi.png", desc: "" }
     ]
   },
   {
     id: "pepon_diamante",
     titulo: "12. PREMIO PEPÓN DE DIAMANTE (PERSONAJE DEL AÑO)",
-    descripcion: "El Main Event. El único trofeo físico grande de la noche, a criterio absoluto del jurado sobre quién marcó mi 2026.",
+    descripcion: "El Main Event, dedicado a quienes más me rompieron las pelotas este año.",
     imagen: "",
     nominados: [
       {
         nombre: "Nicolás Santana",
-        foto: "",
+        foto: "nico2.png",
         desc: "Por un grandísimo año trabajando juntos en la cabina de Proyección, limpiando polvo, recalibrando lámparas, y viboreando en los pasillos."
       },
       {
         nombre: "Juana Olmedo",
-        foto: "",
+        foto: "juana2.png",
         desc: "Compañera de todos los proyectos que hice este año: el desarrollo de mi primer largometraje, mi último ENERC Se Proyecta, y un videoclip falopero. Guerrera absoluta."
       },
       {
         nombre: "Manuel Martínez",
-        foto: "",
+        foto: "manu.png",
         desc: "Este diseñador audiovisual se subió y arrancamos con nuestro primer largometraje codo a codo, y encima me carreó en el LoL como nunca."
       },
       {
         nombre: "Luciano Velázquez",
-        foto: "",
+        foto: "lucho2.png",
         desc: "LUCHITO VELÁZQUEZ SIEMPRE PRESENTE"
       },
       {
         nombre: "Delfina Carrencá",
-        foto: "",
+        foto: "delfi2.png",
         desc: "Mi máxima cómplice desde 2022, después de una semana histórica en la Feliz nos despedimos de la ENERC a lo grande. Suena 'Hay un cuento'."
       },
       {
         nombre: "Sol Pulpeiro",
-        foto: "",
+        foto: "solp.png",
         desc: "Underdog. La persona que más me hizo reír en el año. Al final las mujeres sí son graciosas. Meter esas stacker a Yo narciso fue la mejor decisión del mundo."
       }
     ]
