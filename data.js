@@ -193,6 +193,12 @@ const INVITADOS = [
     bajada: "PREGUNTALE CADA MEDIA HORA CUANTOS TRAGOS MEZCLO EN LA NOCHE. PRECAUCIÓN EXTREMA."
   },
   {
+    nombre: "Lucía Castello",
+    rol: "DIRECTORA DE SONIDO",
+    bajada: "Acceso total a la ÚLTIMA PEPEMANIA.",
+    prode: false
+  },
+  {
     nombre: "Luciano Velázquez",
     rol: "EL QUE GRITA: DALEEEEEEEEEEEE",
     bajada: "Habilitado para poder hacer locuras... EL LOCO."
@@ -221,6 +227,11 @@ const INVITADOS = [
     nombre: "Manuel Boetto",
     rol: "EL TIPO CON ESTILO",
     bajada: "Seguramente sea el tipo más cool de la fiesta. Pedile que te explique su outfit."
+  },
+  {
+    nombre: "Mateo Niro",
+    rol: "PRODUCTOR DESARRAIGADO",
+    bajada: "En España y en cualquier parte del mundo, siempre mi produ bro.",
   },
   {
     nombre: "Melanie Martínez",
@@ -269,6 +280,11 @@ const INVITADOS = [
     prode: false
   },
   {
+    nombre: "Renata Giudice",
+    rol: "PROGRAMADORA",
+    bajada: "Por siempre en mi memoria después de meterme a La bola negra. Mi heroina.",
+  },
+  {
     nombre: "Santiago Bianchi",
     rol: "EL SILENCIOSO",
     bajada: "Un tipo tranquilo. No lo jodan. Deja un toque los rodajes Bianchi.",
@@ -315,7 +331,12 @@ const INVITADOS = [
     rol: "GAY",
     bajada: "No le preguntes por la mesa de arte que se rompió en Vas a querer rezarme."
   },
-
+  {
+    nombre: "Tomás Luque",
+    rol: "DIRECTOR DE SONIDO",
+    bajada: "Acceso total a la ÚLTIMA PEPEMANIA.",
+    prode: false
+  },
   {
     nombre: "Tomás Quinteros",
     rol: "ORGANIZADOR DE PARTIDOS DE FUTBOL",
