@@ -669,7 +669,7 @@ const FAQS = [
   },
   {
     pregunta: "¿Cómo voy?",
-    respuesta: "Mirá gordo no está muy lejos y te estoy ofreciendo 10 horas de pileta. Ponete de acuerdo con otros 3 y tomate un Uber hijo de puta. Si no tenés el 101, 114 y 150."
+    respuesta: "Mirá gordo no está muy lejos y te estoy ofreciendo 10 horas de pileta, amigos, música y metegol. Ponete de acuerdo con otros 3 y tomate un Uber hijo de puta. Si no tenés el 101, 114 y 150."
   },
   {
     pregunta: "¿Puedo ir con alguien?",
@@ -684,8 +684,8 @@ const FAQS = [
     respuesta: "pepeprodu"
   },
   {
-    pregunta: "Además de eso, ¿llevo algo?",
-    respuesta: "Siempre es bienvenido el escabio."
+    pregunta: "¿Qué hay que llevar?",
+    respuesta: "Siempre es bienvenido el escabio. Trae que me quiero hacer mierda porque esa semana se estrena Doomsday y Dune y en el laburo me van a romper el orto."
   },
   {
     pregunta: "¿Ig del cumpleañero?",
