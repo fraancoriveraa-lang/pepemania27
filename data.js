@@ -25,9 +25,19 @@ const INVITADOS = [
     bajada: "Acceso total a la ÚLTIMA PEPEMANIA.",
   },
   {
+    nombre: "Alix Torio",
+    rol: "MI OFICIAL DE SERVICIOS PART TIME ESPAÑOLA FAVORITA",
+    bajada: "Acceso total a la ÚLTIMA PEPEMANIA.",
+  },
+  {
     nombre: "Angélica Marcano",
     rol: "PRODUCTORA CONSAGRADA",
     bajada: "Prohíbido consumir arroz durante el evento."
+  },
+  {
+    nombre: "Anibal Ojeda",
+    rol: "EL WAO",
+    bajada: "Acceso total a la ÚLTIMA PEPEMANIA.",
   },
   {
     nombre: "Ariana Livolsi",
@@ -51,6 +61,11 @@ const INVITADOS = [
     rol: "PERSONAJE HISTÓRICO",
     bajada: "Bancando el Pepismo antes que siquiera exista.",
     prode: false
+  },
+  {
+    nombre: "Camila Bombig",
+    rol: "OFICIAL DE VENTAS",
+    bajada: "Acceso total a la ÚLTIMA PEPEMANIA."
   },
   {
     nombre: "Camila Sassano",
@@ -140,6 +155,11 @@ const INVITADOS = [
     bajada: "Autorizado a pedirle DNI a todos los presentes, así como se los pidió a Seth Rollins. Puta cabra."
   },
   {
+    nombre: "Gabriel Britez",
+    rol: "TÉCNICO HOT",
+    bajada: "Acceso total a la ÚLTIMA PEPEMANIA."
+  },
+  {
     nombre: "Gabriel González Monasterios",
     rol: "MONTAJISTA HOT",
     bajada: "Prohíbido tener un debate de cine muy complejo después de la 1 AM. Porfa te pido Gabi.",
@@ -178,6 +198,11 @@ const INVITADOS = [
     bajada: "Le enseño al cumpleañero todo lo que sabe. Autorizada a canilla libre en lo que quiera."
   },
   {
+    nombre: "Joanna Correa",
+    rol: "MI OFICIAL DE SERVICIOS PART TIME ARGENTINA FAVORITA",
+    bajada: "Acceso total a la ÚLTIMA PEPEMANIA.",
+  },
+  {
     nombre: "Juana Olmedo",
     rol: "HEREDERA DEL IMPERIO",
     bajada: "Nueva cara de ENERC Se Proyecta. Habilitada para gestionar recursos durante la noche... quería que le arme el cumple y todo no"
@@ -191,6 +216,11 @@ const INVITADOS = [
     nombre: "Lautaro Román",
     rol: "OFICIAL DE VENTAS",
     bajada: "Debe participar en la Steel Ball Run de escabio."
+  },
+  {
+    nombre: "Leonardo Acuña",
+    rol: "WOLFGANG AMADEUS MOZART",
+    bajada: "Acceso total a la ÚLTIMA PEPEMANIA.",
   },
   {
     nombre: "Lisandro Tapia",
@@ -309,6 +339,12 @@ const INVITADOS = [
     bajada: "Preguntale sobre sus mayores andanzas en el PERLA."
   },
   {
+    nombre: "Pamela Britez",
+    rol: "OFICIAL DE VENTAS",
+    bajada: "Acceso total a la ÚLTIMA PEPEMANIA.",
+    prode: false
+  },
+  {
     nombre: "Paula Ramírez",
     rol: "GUIONISTA",
     bajada: "Acceso total a la ÚLTIMA PEPEMANIA.",
@@ -356,6 +392,11 @@ const INVITADOS = [
     rol: "TOBA",
     bajada: "Acceso total a la ÚLTIMA PEPEMANIA.",
     prode: false
+  },
+  {
+    nombre: "Tino Álvarez",
+    rol: "DUEÑO DE UNA QUINTA MEJOR",
+    bajada: "Perdón Tino pero tu quinta me quedaba muy lejos",
   },
   {
     nombre: "Titi Maetta",
