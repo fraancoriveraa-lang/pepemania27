@@ -25,6 +25,12 @@ const INVITADOS = [
     bajada: "Prohíbido consumir arroz durante el evento."
   },
   {
+    nombre: "Ariana Livolsi",
+    rol: "TRABAJADORA SOCIAL",
+    bajada: "Acceso total a la ÚLTIMA PEPEMANIA.",
+    prode: false
+  },
+  {
     nombre: "Brian Fernández",
     rol: "GURU DEL FUTBOL",
     bajada: "Ganador del prode 2026. Habilitado a usar el metegol toda la noche. Prohibido dormirse antes de las 3 am."
