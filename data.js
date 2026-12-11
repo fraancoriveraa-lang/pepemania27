@@ -360,7 +360,7 @@ const INVITADOS = [
   {
     nombre: "Uma Corengia",
     rol: "PRODUCTORA HOT",
-    bajada: "No vino a la Pepemania otra vez... Mía Curcio es más en mis libros."
+    bajada: "No vino a las últimas dos Pepemania... si no viene a esta, Mía Curcio es más en mis libros."
   },
   {
     nombre: "Valentino Biscay",
