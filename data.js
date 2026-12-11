@@ -194,6 +194,12 @@ const INVITADOS = [
     prode: false
   },
   {
+    nombre: "Lucrecia Castro",
+    rol: "GUIONISTA INFLUENCER",
+    bajada: "Acceso total a la ÚLTIMA PEPEMANIA.",
+    prode: false
+  },
+  {
     nombre: "Luana Lizarraga",
     rol: "LA MÁS MANIJA",
     bajada: "PREGUNTALE CADA MEDIA HORA CUANTOS TRAGOS MEZCLO EN LA NOCHE. PRECAUCIÓN EXTREMA."
