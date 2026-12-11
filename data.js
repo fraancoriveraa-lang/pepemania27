@@ -20,6 +20,11 @@ const INVITADOS = [
     bajada: "Una última Pepemania."
   },
   {
+    nombre: "Agustina Duarte",
+    rol: "PRODUCTORA",
+    bajada: "Acceso total a la ÚLTIMA PEPEMANIA.",
+  },
+  {
     nombre: "Angélica Marcano",
     rol: "PRODUCTORA CONSAGRADA",
     bajada: "Prohíbido consumir arroz durante el evento."
@@ -266,6 +271,12 @@ const INVITADOS = [
     nombre: "Melina Zabala",
     rol: "PRIMER BFF",
     bajada: "Si estás leyendo esto en la Pepemania 27: sos un afortunado. Melina es tan legendaria en mi vida que pocas veces nos honra con su presencia."
+  },
+  {
+    nombre: "Micol Coria",
+    rol: "DIRECTORA DE ARTE",
+    bajada: "Acceso total a la ÚLTIMA PEPEMANIA.",
+    prode: false
   },
   {
     nombre: "Nacho Colombo",
