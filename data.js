@@ -274,6 +274,11 @@ const INVITADOS = [
     bajada: "Preguntale sobre sus mayores andanzas en el PERLA."
   },
   {
+    nombre: "Ramiro Ausilio",
+    rol: "DIRECTOR JAPONES",
+    bajada: "Directo de Japón y rumbo a la Pepemania. Históricas indicaciones a enanos y trans.",
+  },
+  {
     nombre: "Rayen Curtoni",
     rol: "DIRECTORA FANTÁSTICA",
     bajada: "Manifiesta fiesta todo el tiempo. Fiestera mal.",
