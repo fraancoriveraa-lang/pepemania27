@@ -31,6 +31,12 @@ const INVITADOS = [
     prode: false
   },
   {
+    nombre: "Biole Tapia",
+    rol: "GUIONISTA EN COMPETENCIA",
+    bajada: "Acceso total a la ÚLTIMA PEPEMANIA.",
+    prode: false
+  },
+  {
     nombre: "Brian Fernández",
     rol: "GURU DEL FUTBOL",
     bajada: "Ganador del prode 2026. Habilitado a usar el metegol toda la noche. Prohibido dormirse antes de las 3 am."
@@ -231,6 +237,12 @@ const INVITADOS = [
     bajada: "Morocha hot y soltera. Va... creo, cambia rápido el estado civil."
   },
   {
+    nombre: "Malena Manzoni",
+    rol: "LA GUIONISTA DE LA PEPEMANIA",
+    bajada: "Acceso total a la ÚLTIMA PEPEMANIA.",
+    prode: false
+  },
+  {
     nombre: "Manuel Martínez Philips",
     rol: "MEJOR ADC",
     bajada: "Pase para carrearme en el LoL."
@@ -284,6 +296,12 @@ const INVITADOS = [
     nombre: "Olivia Burlo",
     rol: "JUNIOR EXECUTIVE",
     bajada: "Preguntale sobre sus mayores andanzas en el PERLA."
+  },
+  {
+    nombre: "Paula Ramírez",
+    rol: "GUIONISTA",
+    bajada: "Acceso total a la ÚLTIMA PEPEMANIA.",
+    prode: false
   },
   {
     nombre: "Ramiro Ausilio",
